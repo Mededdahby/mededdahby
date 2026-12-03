@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" fill="none" role="img" aria-label="Mohamed Eddahby, full-stack developer">
+  <defs>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" stroke="#111111" stroke-opacity="0.022" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="380" fill="#FAF7F2"/>
+  <circle cx="1150" cy="18" r="292" fill="#F1E3D4"/>
+  <rect width="1280" height="380" fill="url(#grid)"/>
+
+  <rect x="72" y="56" width="90" height="46" rx="10" fill="#101010"/>
+  <text x="117" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="1.5" fill="#FAF7F2">MED</text>
+  <text x="182" y="85" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#7A7368">FULL-STACK DEVELOPER</text>
+
+  <text x="72" y="198" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-1.5" fill="#0E0E0E">Mohamed Eddahby</text>
+
+  <text x="72" y="250" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#4A443C">Full-stack products, thoughtful interfaces,</text>
+  <text x="72" y="284" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#4A443C">and practical software engineering.</text>
+
+  <text x="72" y="340" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" letter-spacing="3.5" fill="#A66A00">NEXT.JS  &#183;  REACT  &#183;  TYPESCRIPT  &#183;  NODE.JS</text>
+
+  <g transform="translate(1012 216) rotate(7)">
+    <rect x="-145" y="-115" width="290" height="230" rx="18" fill="#D8A21A"/>
+  </g>
+
+  <g transform="translate(1040 178) rotate(-5)">
+    <rect x="-150" y="-112" width="300" height="224" rx="18" fill="#121212"/>
+    <circle cx="120" cy="-84" r="5" fill="#FF7B5F"/>
+    <text x="-118" y="-58" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#D9A21B">CURRENTLY BUILDING</text>
+    <text x="-118" y="-16" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#FAF7F2">Prompt Bunker</text>
+    <text x="-118" y="12" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#B8B0A5">Prompt operations workspace</text>
+    <line x1="-118" y1="44" x2="118" y2="44" stroke="#34302B" stroke-width="1"/>
+    <text x="-118" y="76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#FF8A70">promptbunker.com</text>
+  </g>
+</svg>

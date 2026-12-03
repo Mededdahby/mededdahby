@@ -1,98 +1,43 @@
-<h2 align="center">Hi 👋! My name is Mohamed Eddahby</h2>
-
-![](https://komarev.com/ghpvc/?username=mededdahby)
-
- <a href="https://med-eddahby-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=vercel&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="portfolio logo" />
+<p align="center">
+  <a href="https://eddahby.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mededdahby/mededdahby/main/assets/banner-dark.svg">
+      <img src="https://raw.githubusercontent.com/Mededdahby/mededdahby/main/assets/banner-light.svg" alt="Mohamed Eddahby — full-stack developer. Full-stack products, thoughtful interfaces, and practical software engineering." width="100%">
+    </picture>
   </a>
-  
-###
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mededdahby&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-  <img src="https://github-readme-stats.vercel.app/api?username=mededdahby&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=mededdahby&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-</div>
+I'm a full-stack developer in Morocco. I build web products end to end — data model, API, interface, and the unglamorous parts that keep them reliable after launch.
 
-###
+Most of my work is **TypeScript, React, Next.js, and PostgreSQL**, with **ASP.NET Core** when a project calls for it. I care about clear boundaries, fast interfaces, and software that survives the demo.
 
-<br clear="both">
+## Now
 
-<img align="right" height="220" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGQ0MzM4dmxmZGtzc2FkejF6YzhxOW9kN3hieHZqY3pwajd2cHp2MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TFPdmm3rdzeZ0kP3zG/giphy.gif"  />
+- **[Prompt Bunker](https://www.promptbunker.com)** — A prompt-operations workspace for teams: versioning, AI review, tasks, roles, and billing in one prompt-to-launch flow.  
+  `Next.js 16` · `React 19` · `TypeScript` · `Convex` · `Clerk` · `Groq`
+- **[SoloTradeKit](https://www.solotradekit.com)** — Mobile-first field-service SaaS that takes a solo tradesperson from request to estimate, invoice, and payment.  
+  `Next.js` · `TypeScript` · `Convex` · `Stripe`
+- **[Morocco Immersion](https://eddahby.tech/projects/morocco-immersion-platform)** — A travel platform and publishing dashboard with a typed API boundary between editorial content and public pages.  
+  `Next.js 16` · `Prisma` · `PostgreSQL` · `Auth.js`
 
-###
+## Public work
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-</div>
+- **[Mosque Admin](https://github.com/Mededdahby/Mosque_App)** — ASP.NET Core MVC system for contributors, events, finances, and prayer times.  
+  `C#` · `SQL Server` · `ASP.NET Core MVC`
+- **[Postepea](https://github.com/Mededdahby/Postepea)** — Publishing platform with authentication and editorial reading flows. [Live](https://postepea.vercel.app)  
+  `Next.js` · `NextAuth` · `Tailwind CSS`
+- **[AI-Starter](https://github.com/Mededdahby/AI-Starter)** — A docs-first starting point for multi-tenant SaaS and AI products: workspaces, billing, prompt boundaries, and validation.  
+  `Next.js` · `Prisma` · `Stripe`
 
-###
+## Toolkit
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="35" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="35" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="35" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="35" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="35" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="35" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="35" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="35" alt="tailwindcss logo"  />
-</div>
+**Languages** — TypeScript, JavaScript, C#, Java, SQL  
+**Frontend** — React, Next.js, Tailwind CSS, shadcn/ui  
+**Backend** — Node.js, Prisma, PostgreSQL, MongoDB, ASP.NET Core  
+**Tooling** — Git, Vercel, Figma, Postman
 
-###
+## Elsewhere
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="35" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="35" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="35" alt="oracle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="35" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="35" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="35" alt="gitlab logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="35" alt="npm logo"  />
-</div>
+[Portfolio](https://eddahby.tech) · [LinkedIn](https://linkedin.com/in/mohamed-eddahby) · [X](https://x.com/MedEddahby) · [Email](mailto:eddahby.contact@gmail.com)
 
-###
-
-<div align="center">
-<a href="mailto:mededdahby1@gmail.com" type="email" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-</a>
-<a href="https://www.linkedin.com/in/mohamed-eddahby-b10721231/" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-</a>
-
- <a href="https://twitter.com/MohamedEddahby" target="_blank"> <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  /></a>
-</div>
-
-###
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/mededdahby/mededdahby/output/snake.svg" alt="Snake animation" />
-
-###
+<sub>Based in Morocco · Open to full-time roles and select freelance work.</sub>
