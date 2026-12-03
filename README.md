@@ -38,6 +38,6 @@ Most of my work is **TypeScript, React, Next.js, and PostgreSQL**, with **ASP.NE
 
 ## Elsewhere
 
-[Portfolio](https://eddahby.tech) · [LinkedIn](https://linkedin.com/in/mohamed-eddahby) · [X](https://x.com/MedEddahby) · [Email](mailto:eddahby.contact@gmail.com)
+[Portfolio](https://eddahby.tech) · [LinkedIn](https://www.linkedin.com/in/mededdahby) · [X](https://x.com/MohamedEddahby) · [Email](mailto:eddahby.contact@gmail.com)
 
 <sub>Based in Morocco · Open to full-time roles and select freelance work.</sub>
