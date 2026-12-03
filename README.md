@@ -13,10 +13,10 @@ Most of my work is **TypeScript, React, Next.js, and PostgreSQL**, with **ASP.NE
 
 ## Now
 
-- **[Prompt Bunker](https://www.promptbunker.com)** — A prompt-operations workspace for teams: versioning, AI review, tasks, roles, and billing in one prompt-to-launch flow.  
-  `Next.js 16` · `React 19` · `TypeScript` · `Convex` · `Clerk` · `Groq`
 - **[SoloTradeKit](https://www.solotradekit.com)** — Mobile-first field-service SaaS that takes a solo tradesperson from request to estimate, invoice, and payment.  
   `Next.js` · `TypeScript` · `Convex` · `Stripe`
+- **[Prompt Bunker](https://www.promptbunker.com)** — A prompt-operations workspace for teams: versioning, AI review, tasks, roles, and billing in one prompt-to-launch flow.  
+  `Next.js 16` · `React 19` · `TypeScript` · `Convex` · `Clerk` · `Groq`
 - **[Morocco Immersion](https://eddahby.tech/projects/morocco-immersion-platform)** — A travel platform and publishing dashboard with a typed API boundary between editorial content and public pages.  
   `Next.js 16` · `Prisma` · `PostgreSQL` · `Auth.js`
 

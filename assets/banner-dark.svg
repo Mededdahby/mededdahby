@@ -28,9 +28,9 @@
     <rect x="-150" y="-112" width="300" height="224" rx="18" fill="#F5EFE5"/>
     <circle cx="120" cy="-84" r="5" fill="#E2603F"/>
     <text x="-118" y="-58" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5" fill="#8B5E00">CURRENTLY BUILDING</text>
-    <text x="-118" y="-16" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#12100E">Prompt Bunker</text>
-    <text x="-118" y="12" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#5E574D">Prompt operations workspace</text>
+    <text x="-118" y="-16" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#12100E">SoloTradeKit</text>
+    <text x="-118" y="12" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#5E574D">Field-service SaaS for solo pros</text>
     <line x1="-118" y1="44" x2="118" y2="44" stroke="#D8D0C3" stroke-width="1"/>
-    <text x="-118" y="76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#B8502F">promptbunker.com</text>
+    <text x="-118" y="76" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#B8502F">solotradekit.com</text>
   </g>
 </svg>
