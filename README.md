@@ -1,98 +1,119 @@
-<h2 align="center">Hi 👋! My name is Mohamed Eddahby</h2>
-
-![](https://komarev.com/ghpvc/?username=mededdahby)
-
- <a href="https://med-eddahby-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=vercel&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="portfolio logo" />
-  </a>
-  
-###
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mededdahby&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-  <img src="https://github-readme-stats.vercel.app/api?username=mededdahby&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=mededdahby&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · mededdahby</sub></p>
+<h1>Med EDDAHBY</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Hey, I'm Mohamed EDDAHBY, a passionate programmer and tech enthusiast. Explore my projects on GitHub.
+
+ Let's code and innovate together!</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Morocco</sub></p>
+<p><a href="https://github.com/mededdahby">GitHub</a> &nbsp;·&nbsp; <a href="https://eddahby.tech">Website</a> &nbsp;·&nbsp; <a href="https://x.com/MedEddahby">X</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/99148703?u=40ba0f9bf5c79620d019637c398900538c3232d3&amp;v=4" width="180" alt="Med EDDAHBY GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
-###
+<h2>What teams can evaluate quickly</h2>
 
-<br clear="both">
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Java · TypeScript · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>23 repositories · 77 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>290 contributions · 109 active days</p></td>
+</tr>
+</table>
 
-<img align="right" height="220" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGQ0MzM4dmxmZGtzc2FkejF6YzhxOW9kN3hieHZqY3pwajd2cHp2MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TFPdmm3rdzeZ0kP3zG/giphy.gif"  />
+<p><sub>Hey, I'm Mohamed EDDAHBY, a passionate programmer and tech enthusiast. Explore my projects on GitHub.
 
-###
+ Let's code and innovate together!</sub></p>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-</div>
+<h2>Proof at a glance</h2>
 
-###
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>23</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>77</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>290</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>88</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="35" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="35" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="35" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="35" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="35" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="35" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="35" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="35" alt="tailwindcss logo"  />
-</div>
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mededdahby"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mededdahby&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99148703%3Fu%3D40ba0f9bf5c79620d019637c398900538c3232d3%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=mededdahby&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99148703%3Fu%3D40ba0f9bf5c79620d019637c398900538c3232d3%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Med EDDAHBY GitHub proof metrics" />
+</picture></a>
+</p>
 
-###
+<h2>Selected work</h2>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="35" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="35" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="35" alt="oracle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="35" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="35" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="35" alt="gitlab logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="35" alt="npm logo"  />
-</div>
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=mededdahby&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99148703%3Fu%3D40ba0f9bf5c79620d019637c398900538c3232d3%26v%3D4&repos=mededdahby%2Ffitness_App%2Cmededdahby%2FMosque_App%2Cmededdahby%2Fevent-dev_hub%2Cmededdahby%2FMail-box&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=mededdahby&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99148703%3Fu%3D40ba0f9bf5c79620d019637c398900538c3232d3%26v%3D4&repos=mededdahby%2Ffitness_App%2Cmededdahby%2FMosque_App%2Cmededdahby%2Fevent-dev_hub%2Cmededdahby%2FMail-box&v=recruiter-projects-1&mode=dark" width="100%" alt="Med EDDAHBY selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Mededdahby/fitness_App">fitness_App</a></h3>
+<p>Fitness Explorer: A React web app helping users discover and learn exercises for every body part! Explore detailed info, watch videos, and kickst</p>
+<p><sub>JavaScript · ⭐ 3 · 🍴 0</sub></p>
+<p><a href="https://github.com/Mededdahby/fitness_App">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-###
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Mededdahby/Mosque_App">Mosque_App</a></h3><p>Mosque Admin System: A digital hub for mosques, powered by ASP.NET Core MVC, streamlining contributor management, event scheduling, and financial t</p><p><sub>C# · ⭐ 9</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Mededdahby/event-dev_hub">event-dev_hub</a></h3><p>The Hub For Every Dev Event You Can't Miss</p><p><sub>TypeScript · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Mededdahby/Mail-box">Mail-box</a></h3><p>MailBox App: Secure, user-friendly Java app with Socket communication, Swing GUI, and MySQL database. Ensures seamless user interaction for effici</p><p><sub>Java · ⭐ 4</sub></p></td>
+</tr>
+</table>
 
-<div align="center">
-<a href="mailto:mededdahby1@gmail.com" type="email" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-</a>
-<a href="https://www.linkedin.com/in/mohamed-eddahby-b10721231/" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-</a>
+<h2>Technical toolkit</h2>
 
- <a href="https://twitter.com/MohamedEddahby" target="_blank"> <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  /></a>
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mededdahby&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99148703%3Fu%3D40ba0f9bf5c79620d019637c398900538c3232d3%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=mededdahby&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99148703%3Fu%3D40ba0f9bf5c79620d019637c398900538c3232d3%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Med EDDAHBY technology stack" />
+</picture>
+</p>
 
-###
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>92% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>4% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>C#</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
 
-<br clear="both">
+<h2>Consistency signal</h2>
 
-<img src="https://raw.githubusercontent.com/mededdahby/mededdahby/output/snake.svg" alt="Snake animation" />
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mededdahby&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99148703%3Fu%3D40ba0f9bf5c79620d019637c398900538c3232d3%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mededdahby&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99148703%3Fu%3D40ba0f9bf5c79620d019637c398900538c3232d3%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Med EDDAHBY contribution activity" />
+</picture>
+</p>
 
-###
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/mededdahby">GitHub</a><br /><a href="https://eddahby.tech">Website</a><br /><a href="https://x.com/MedEddahby">X</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Med EDDAHBY · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mededdahby">GitSkins</a></sub></p>
