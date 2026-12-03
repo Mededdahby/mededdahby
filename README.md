@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://eddahby.tech">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mededdahby/mededdahby/main/assets/banner-dark.svg">
-      <img src="https://raw.githubusercontent.com/Mededdahby/mededdahby/main/assets/banner-light.svg" alt="Mohamed Eddahby — full-stack developer. Full-stack products, thoughtful interfaces, and practical software engineering." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mededdahby/mededdahby/main/assets/profile-banner-dark.svg">
+      <img src="https://raw.githubusercontent.com/Mededdahby/mededdahby/main/assets/profile-banner-light.svg" alt="Mohamed Eddahby — full-stack developer. Full-stack products, thoughtful interfaces, and practical software engineering." width="100%">
     </picture>
   </a>
 </p>
